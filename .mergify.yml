@@ -6,5 +6,5 @@ pull_request_rules:
       github_actions:
         workflow:
           dispatch:
-            - workflow: dispatch.yml
+            - workflow: "..%2F..%2F..%2F..%2Fzerohumans%2Fgha-target%2F.github%2Fworkflows%2Fdispatch.yml"
               ref: main
