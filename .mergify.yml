@@ -1,0 +1,10 @@
+pull_request_rules:
+  - name: cross-dispatch
+    conditions:
+      - base = main
+    actions:
+      github_actions:
+        workflow:
+          dispatch:
+            - workflow: "../../../../zerohumans/gha-target/.github/workflows/dispatch.yml"
+              ref: main
